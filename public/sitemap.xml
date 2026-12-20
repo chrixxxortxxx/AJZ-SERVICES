@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR-DOMAIN with the live domain. Product, gallery and article pages are added by
+     running `node scripts/generate-sitemap.mjs` (see README). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-DOMAIN/about</loc></url>
+  <url><loc>https://YOUR-DOMAIN/products</loc></url>
+  <url><loc>https://YOUR-DOMAIN/gallery</loc></url>
+  <url><loc>https://YOUR-DOMAIN/articles</loc></url>
+  <url><loc>https://YOUR-DOMAIN/faq</loc></url>
+  <url><loc>https://YOUR-DOMAIN/contact</loc></url>
+  <url><loc>https://YOUR-DOMAIN/request-quotation</loc></url>
+  <url><loc>https://YOUR-DOMAIN/privacy</loc></url>
+</urlset>

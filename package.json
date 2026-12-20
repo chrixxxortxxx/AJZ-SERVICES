@@ -1,0 +1,27 @@
+{
+  "name": "ajz-signages",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sitemap": "node --env-file=.env.local scripts/generate-sitemap.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.94.0",
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.546.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

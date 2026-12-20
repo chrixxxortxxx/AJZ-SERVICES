@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /admin
+Disallow: /login
+Disallow: /register
+Disallow: /reset-password
+
+# Replace with your live domain after deployment
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
